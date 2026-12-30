@@ -12,7 +12,7 @@ on:
       - "Package@swift-5.7.swift"
       - "Package@swift-5.8.swift"
       - "Package.swift"
-      - "Source/Flare/**"
+      - "Sources/Flare/**"
       - "Tests/**"
 
 permissions:
