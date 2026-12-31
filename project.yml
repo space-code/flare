@@ -5,6 +5,13 @@ options:
     macOS: 10.15
     tvOS: 13.0
     watchOS: 7.0
+settings:
+  base:
+    # Xcode 27 refuses to build for older systems than these.
+    "IPHONEOS_DEPLOYMENT_TARGET[sdk=iphone*27*]": "15.0"
+    "MACOSX_DEPLOYMENT_TARGET[sdk=macosx27*]": "12.0"
+    "TVOS_DEPLOYMENT_TARGET[sdk=appletv*27*]": "15.0"
+    "WATCHOS_DEPLOYMENT_TARGET[sdk=watch*27*]": "9.0"
 packages:
   # External
 
