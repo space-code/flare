@@ -19,7 +19,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 <!-- git-cliff: end of header -->
+## [Unreleased]
 
+### Miscellaneous Tasks
+- Update runners
+  - Contributed by [@ns-vasilev](https://github.com/ns-vasilev) in Pull Request [#280](https://github.com/space-code/flare/pull/280).
 
 ## [3.3.2](https://github.com/space-code/flare/releases/tag/3.3.2)
 
@@ -365,6 +369,7 @@ Released on 2023-09-14. All issues associated with this milestone can be found u
 - Release 2.0.0
   - Contributed by [@ns-vasilev](https://github.com/ns-vasilev) in Pull Request [#4](https://github.com/space-code/flare/pull/4).
 
+[unreleased]: https://github.com/space-code/flare/compare/3.3.2..HEAD
 [3.3.2]: https://github.com/space-code/flare/compare/3.3.1..3.3.2
 [3.3.1]: https://github.com/space-code/flare/compare/3.3.0..3.3.1
 [3.3.0]: https://github.com/space-code/flare/compare/3.2.0..3.3.0
